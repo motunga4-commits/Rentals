@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane alignment="CENTER" hgap="15.0" vgap="12.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.RentalController">
+    <padding>
+        <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+    </padding>
+    <columnConstraints>
+        <ColumnConstraints halignment="RIGHT" minWidth="100.0" />
+        <ColumnConstraints minWidth="200.0" />
+    </columnConstraints>
+    <children>
+        <Label text="Customer:" />
+        <ComboBox fx:id="customerCombo" prefWidth="200.0" GridPane.columnIndex="1" />
+
+        <Label text="Genre:" GridPane.rowIndex="1" />
+        <ComboBox fx:id="genreCombo" onAction="#handleGenreFilter" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Movies:" GridPane.rowIndex="2" />
+        <ComboBox fx:id="movieCombo" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Button maxWidth="Infinity" onAction="#handleSaveRental" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Save Rental" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Borrowed:" GridPane.rowIndex="4" />
+        <ComboBox fx:id="borrowedCombo" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+        <Button maxWidth="Infinity" onAction="#handleReturnMovie" style="-fx-background-color: #337ab7; -fx-text-fill: white;" text="Return Movie" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+        <Label text="Returned:" GridPane.rowIndex="6" />
+        <ComboBox fx:id="returnedCombo" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+    </children>
+</GridPane>
